@@ -1,3 +1,5 @@
+#std::complex#
+
 We can define our point class by typing **typedef complex<double> point;** at the start of our program. To access our x- and y-coordinates, we can macro the **real()** and **imag()** functions by using *#define*. Of course, don't forget to _#include \<complex\>_ before anything.
 
     #include <iostream>
