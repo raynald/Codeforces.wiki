@@ -22,3 +22,5 @@ We can define our point class by typing **typedef complex<double> point;** at th
 #ios::sync_with_stdio(false)#
 Make sure to use 'printf' if handle large output
 
+#std::unique#
+Remove consecutive duplicates
