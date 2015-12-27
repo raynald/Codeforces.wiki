@@ -24,3 +24,5 @@ Make sure to use 'printf' if handle large output
 
 #std::unique#
 Remove consecutive duplicates
+#std::lower_bound#
+Returns an iterator pointing to the first element in the range [first,last) which does not compare less than val.
