@@ -18,3 +18,7 @@ We can define our point class by typing **typedef complex<double> point;** at th
     	cout << a << ' ' << b << endl; // (2, 0) (3, 7)
     	cout << a + b << endl;         // (5, 7)
     }
+
+#ios::sync_with_stdio(false)#
+Make sure to use 'printf' if handle large output
+
