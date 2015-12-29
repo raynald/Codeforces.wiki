@@ -1,1 +1,1 @@
-TBD
+Result from HHVM is always different from that submitted to the judge. No more coding in PHP.
